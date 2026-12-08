@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5fa;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background: #493b75;
+    color: white;
+    border-radius: 10px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.card p {
+    font-size: 24px;
+    margin-top: 15px;
+    color: #493b75;
+    font-weight: bold;
+}
+
+.form-section, .transactions {
+    background: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    background: #493b75;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #30244f;
+}
+
+li {
+    list-style: none;
+    padding: 15px;
+    margin-top: 10px;
+    background: #f4f5fa;
+    border-radius: 5px;
+}
+
+.income-item {
+    border-left: 5px solid green;
+}
+
+.expense-item {
+    border-left: 5px solid red;
+}
+
+.delete-btn {
+    background: #d93636;
+    margin-left: 10px;
+}
+
+@media (max-width: 600px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+#form-message {
+    color: red;
+    font-size: 14px;
+}
+
+.edit-btn {
+    background: #3285b8;
+    margin-left: 10px;
+}
+
+#cancel-btn {
+    background: #777;
+}
+
+#filter {
+    margin-top: 15px;
+    width: 100%;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:focus, input:focus, select:focus {
+    outline: 2px solid #493b75;
+    outline-offset: 2px;
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    main {
+        max-width: 700px;
+    }
+
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

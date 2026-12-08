@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Income & Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Income & Expense Tracker</h1>
+        <p>Manage your money wisely</p>
+    </header>
+
+    <main>
+        <section class="summary">
+            <div class="card">
+                <h3>Total Income</h3>
+                <p id="income">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="expense">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Balance</h3>
+                <p id="balance">₹0</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Add Transaction</h2>
+
+            <form id="transaction-form">
+                <label>Description</label>
+                <input type="text" id="description" required>
+
+                <label>Amount</label>
+                <input type="number" id="amount" min="0.01" step="0.01" required>
+
+                <label>Type</label>
+                <select id="type">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+
+                <label>Category</label>
+                <input type="text" id="category" required>
+
+                <label>Date</label>
+                <input type="date" id="date" required>
+
+                <button type="submit" id="submit-btn">Add Transaction</button>
+                <button type="button" id="cancel-btn" hidden>Cancel Edit</button>
+                <p id="form-message" role="status"></p>
+            </form>
+        </section>
+
+        <section class="transactions">
+            <h2>Transaction History</h2>
+            <label for="filter">Filter Transactions</label>
+
+            <select id="filter">
+                <option value="all">All Transactions</option>
+                <option value="income">Income Only</option>
+                <option value="expense">Expenses Only</option>
+            </select>
+
+            <ul id="transaction-list"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
