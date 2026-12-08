@@ -1,0 +1,115 @@
+# 💰 Income and Expense Tracker
+
+## 📌 About the Project
+
+The Income and Expense Tracker is a simple and responsive web application developed using HTML, CSS, and JavaScript. It helps users manage their income and expenses, track transactions, and calculate their available balance. The application uses LocalStorage to save transaction data in the browser.
+
+## ✨ Features
+
+- Add income and expense transactions.
+- View total income, total expenses, and balance.
+- Edit existing transactions.
+- Delete transactions.
+- Filter transactions by type.
+- Store transaction data using LocalStorage.
+- Validate user inputs.
+- Responsive and user-friendly interface.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Browser LocalStorage
+
+## 📸 Screenshots
+
+### 1. Home Page / Dashboard
+
+![alt text](images/Dashboard.png)
+
+### 2. Add Transaction
+
+![alt text](<images/Add Transaction.png>)
+
+### 3. Transaction History
+
+![alt text](<images/transaction history.png>)
+
+### 4. Edit Transaction
+
+![alt text](<images/Edit Transaction.png>)
+
+### 5. Filter Transactions
+
+![alt text](<images/filter transaction.png>)
+
+
+## 📂 Project Structure
+
+```text
+Income-Expense-Tracker/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+└── screenshots/
+    ├── dashboard.png
+    ├── add-transaction.png
+    ├── transaction-history.png
+    ├── edit-transaction.png
+    |── filter-transactions.png
+```
+
+## 🚀 How to Run the Project
+
+1. Download or clone the repository.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` in your browser.
+4. Start adding and managing your transactions.
+
+## ⚙️ How It Works
+
+1. Enter a transaction description and amount.
+2. Select Income or Expense.
+3. Add the transaction.
+4. View the transaction in the history section.
+5. Edit or delete transactions whenever needed.
+6. View automatically updated income, expense, and balance summaries.
+
+## 🧮 Balance Calculation
+
+**Balance = Total Income − Total Expenses**
+
+## 💾 Data Storage
+
+The application uses browser LocalStorage to save transaction records. The saved data remains available after refreshing the page in the same browser, unless the browser data is cleared.
+
+## 🔮 Future Enhancements
+
+- Add charts and graphs.
+- Add dark mode.
+- Export transactions as CSV.
+- Add transaction categories.
+- Add monthly expense reports.
+
+## 📚 Learning Outcomes
+
+- HTML page structure.
+- CSS styling and responsive design.
+- JavaScript DOM manipulation.
+- Event handling and form validation.
+- CRUD operations.
+- LocalStorage implementation.
+
+## 👩‍💻 Project Information
+
+**Project Name:** Income and Expense Tracker  
+**Project Type:** Milestone Project 1  
+**Technologies:** HTML, CSS, JavaScript
+
+---
+
+⭐ Thank you for checking out my project!
